@@ -3,6 +3,7 @@
     - [2024 Anime Report](https://yuhangtom.github.io/bangumi_yearly_report/konico-2024-anime-report.html)
     - [2023 Anime Report](https://yuhangtom.github.io/bangumi_yearly_report/konico-2023-anime-report.html)
 - Game (`py bangumi_report.py -u konico -y 2026 -t game`)
+    - [2026 Game Report](https://yuhangtom.github.io/bangumi_yearly_report/konico-2026-game-report.html)
     - [2025 Game Report](https://yuhangtom.github.io/bangumi_yearly_report/konico-2025-game-report.html)
     - [2024 Game Report](https://yuhangtom.github.io/bangumi_yearly_report/konico-2024-game-report.html)
     - [2023 Game Report](https://yuhangtom.github.io/bangumi_yearly_report/konico-2023-game-report.html)
