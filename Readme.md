@@ -1,4 +1,5 @@
 - Anime (`py bangumi_report.py -u konico -y 2026 -t anime`)
+    - [2026 Anime Report](https://yuhangtom.github.io/bangumi_yearly_report/konico-2026-anime-report.html)
     - [2025 Anime Report](https://yuhangtom.github.io/bangumi_yearly_report/konico-2025-anime-report.html)
     - [2024 Anime Report](https://yuhangtom.github.io/bangumi_yearly_report/konico-2024-anime-report.html)
     - [2023 Anime Report](https://yuhangtom.github.io/bangumi_yearly_report/konico-2023-anime-report.html)
